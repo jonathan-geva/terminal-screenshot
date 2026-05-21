@@ -1,0 +1,10 @@
+{
+  "name": "terminal-screenshot",
+  "version": "1.0.0",
+  "description": "Render terminal commands and output as polished high-resolution screenshots.",
+  "private": false,
+  "license": "MIT",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

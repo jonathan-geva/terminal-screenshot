@@ -1,0 +1,4 @@
+interface:
+  display_name: "Terminal Screenshot"
+  short_description: "Create polished terminal screenshots"
+  default_prompt: "Use $terminal-screenshot to render terminal commands and outputs as a polished high-resolution PNG."
